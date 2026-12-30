@@ -1,0 +1,48 @@
+[
+  {
+    "id": "PY001",
+    "category": "code_generation",
+    "difficulty": "easy",
+    "prompt": "Write a Python function called count_vowels that accepts a string and returns the number of vowels in the string. The function should be case-insensitive.",
+    "entry_point": "count_vowels",
+    "tests": [
+      {
+        "args": ["hello"],
+        "expected": 2
+      },
+      {
+        "args": ["WORLD"],
+        "expected": 1
+      },
+      {
+        "args": [""],
+        "expected": 0
+      },
+      {
+        "args": ["AEIOU"],
+        "expected": 5
+      }
+    ]
+  },
+  {
+    "id": "PY002",
+    "category": "code_generation",
+    "difficulty": "easy",
+    "prompt": "Write a Python function called reverse_string that accepts a string and returns the string reversed.",
+    "entry_point": "reverse_string",
+    "tests": [
+      {
+        "args": ["hello"],
+        "expected": "olleh"
+      },
+      {
+        "args": [""],
+        "expected": ""
+      },
+      {
+        "args": ["a"],
+        "expected": "a"
+      }
+    ]
+  }
+]
